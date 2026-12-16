@@ -1,6 +1,6 @@
 cask "vencord-installer-cli" do
-  version "1.5.2"
-  sha256 "1239473d17605025c56e78c0828e4b1b73d8d62af6e1b3fb3672fac5de72ca3b"
+  version "1.5.3"
+  sha256 "b0f45d4658226da675869fd2531b153705625624555172b810f915ed04a7c7c1"
 
   url "https://github.com/Vencord/Installer/releases/download/v#{version}/VencordInstallerCli-darwin"
   name "VencordInstallerCli"
