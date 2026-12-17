@@ -1,6 +1,6 @@
 cask "vencord-installer" do
-  version "1.5.2"
-  sha256 "ab6766ebb1b3610b5cbeed8374a232624b5dee8231a9b131ca107517879bfdbb"
+  version "1.5.3"
+  sha256 "8b9a0e1a102cce838b528368ec1627bdd8a028a6727787dfa1654d89ed9f27af"
 
   url "https://github.com/Vencord/Installer/releases/download/v#{version}/VencordInstaller.dmg"
   name "VencordInstaller"
